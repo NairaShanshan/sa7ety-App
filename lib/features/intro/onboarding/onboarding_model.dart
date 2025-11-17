@@ -1,4 +1,6 @@
-import '../../core/constants/app_images.dart';
+
+
+import '../../../core/constants/app_images.dart';
 
 class OnBoardingModel {
 

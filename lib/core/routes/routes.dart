@@ -2,10 +2,11 @@
 
 import 'package:go_router/go_router.dart';
 import 'package:se7ety/features/auth/presentation/pages/login_screen.dart';
-import 'package:se7ety/features/onboarding/onboarding_screen.dart';
-import 'package:se7ety/features/welcome/welcome_screen.dart';
 
-import '../../features/splash/splash_screen.dart';
+import '../../features/intro/onboarding/onboarding_screen.dart';
+import '../../features/intro/splash/splash_screen.dart';
+import '../../features/intro/welcome/welcome_screen.dart';
+
 
 class Routes {
   static const String splash = '/';
@@ -26,16 +27,7 @@ class Routes {
       GoRoute(path: onboarding, builder: (context, state) => const OnboardingScreen()),
       GoRoute(path: welcome, builder: (context, state) => const WelcomeScreen()),
       GoRoute(path: login, builder: (context, state) => const LoginScreen()),
-      // GoRoute(
-      //   path: welcome,
-      //   builder: (context, state) => const WelcomeScreen(),
-      // ),
-      // GoRoute(
-      //   path: login,
-      //   builder: (context, state) => BlocProvider(
-      //     create: (context) => AuthCubit(),
-      //     child: LoginScreen(),
-      //   ),
+
       // ),
       // GoRoute(
       //   path: register,

@@ -5,11 +5,14 @@ import 'package:gap/gap.dart';
 import 'package:se7ety/core/utils/app_colors.dart';
 import 'package:se7ety/core/utils/text_styles.dart';
 import 'package:se7ety/core/widgets/elevated_button.dart';
-import 'package:se7ety/features/onboarding/onboarding_model.dart';
 import 'package:smooth_page_indicator/smooth_page_indicator.dart';
 
-import '../../core/routes/navigations.dart';
-import '../../core/routes/routes.dart';
+import '../../../core/routes/navigations.dart';
+import '../../../core/routes/routes.dart';
+import 'onboarding_model.dart';
+
+
+
 
 class OnboardingScreen extends StatefulWidget {
   const OnboardingScreen({super.key});
